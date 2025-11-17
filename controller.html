@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer Controller (Celular)</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div id="container">
+        <h2>Controle do Cronômetro</h2>
+        
+        <div id="display">00:00</div>
+
+        <div id="config-panel">
+            <input type="number" id="minutosInput" value="5" min="0" placeholder="Minutos">
+            <input type="number" id="segundosInput" value="0" min="0" max="59" placeholder="Segundos">
+            <button id="setTimerBtn">Definir Tempo</button>
+        </div>
+
+        <div id="controls">
+            <button id="startStopBtn">Iniciar</button>
+            <button id="resetBtn">Resetar</button>
+            <button id="modeBtn">Mudar para Cronômetro</button>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-database.js"></script>
+    <script>
+        // *** SUBSTITUA PELAS SUAS PRÓPRIAS CREDENCIAIS ***
+        const firebaseConfig = {
+            apiKey: "SUAS_CREDENCIAS_DO_FIREBASE",
+            authDomain: "SEU_PROJECT_ID.firebaseapp.com",
+            databaseURL: "https://SEU_PROJECT_ID-default-rtdb.firebaseio.com",
+            projectId: "SEU_PROJECT_ID",
+            storageBucket: "...",
+            messagingSenderId: "...",
+            appId: "..."
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    
+    <script src="script.js"></script>
+    <script>
+        // Configura o script para o modo ESCRITA/CONTROLE
+        window.isController = true; 
+        initializeTimer();
+    </script>
+</body>
+</html>

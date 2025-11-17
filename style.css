@@ -1,0 +1,92 @@
+body {
+    background-color: #1a1a1a; /* Fundo escuro */
+    color: #f0f0f0; /* Texto claro */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#container {
+    text-align: center;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+}
+
+/* O DISPLAY PRINCIPAL */
+#display {
+    font-size: 8em; 
+    font-weight: bold;
+    color: #00ff99; /* Cor de destaque (Neon Green) */
+    text-shadow: 0 0 10px rgba(0, 255, 153, 0.7); 
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+}
+
+/* Painel de Configuração */
+#config-panel {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#config-panel input {
+    padding: 10px;
+    margin: 5px;
+    width: 60px;
+    text-align: center;
+    border: 1px solid #444;
+    background-color: #333;
+    color: #f0f0f0;
+    border-radius: 5px;
+}
+
+/* Controles (Botões) */
+#controls button {
+    padding: 12px 25px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 1em;
+}
+
+#startStopBtn {
+    background-color: #007bff; 
+    color: white;
+}
+
+#startStopBtn.paused {
+    background-color: #ffc107; /* Amarelo quando pausado */
+    color: #333;
+}
+
+#resetBtn {
+    background-color: #dc3545; 
+    color: white;
+}
+
+#modeBtn, #setTimerBtn {
+    background-color: #6c757d; 
+    color: white;
+}
+
+/* Estilo para focar apenas no display no OBS (opcional) */
+.obs-display {
+    background-color: transparent !important;
+    height: auto !important;
+}
+
+.obs-display #container {
+    padding: 0;
+}
+
+.hidden {
+    display: none !important;
+}
